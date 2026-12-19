@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наследие без границ // Пермь</title>
+    <!-- Подключение шрифта Montserrat (начертания 300 и 400) -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="../static/styles.css">
+</head>
+<body class="body">
+
+    <header class="header">
+        <div class="header__content">
+            <a href="{{ url_for('home') }}" class="header__link header__link--active">НБГП/</a>
+            <a href="{{ url_for('cat_mus') }}" class="header__link">КАТАЛОГ/</a>
+            <!-- Пустой блок для правой оранжевой линии -->
+            <div class="header__spacer"></div>
+        </div>
+    </header>
+
+    <main class="main">
+        <article class="article">
+            <h1 class="article__title">НАСЛЕДИЕ БЕЗ ГРАНИЦ // ПЕРМЬ</h1>
+            <div class="article__text">
+                <p class="article__paragraph">
+                    <b>Виртуальное экспонирование</b> — демонстрация объектов историко-культурного наследия посредством цифровых технологий. В музейной практике данный формат решает две важные проблемы доступности:<br><br>
+                    1. <b>Нехватка выставочных площадей.</b> Объемы фондов большинства музейных организаций значительно превышают доступные экспозиционные пространства. Виртуальные выставки обеспечивают возможность демонстрировать неограниченное количество экспонатов.<br>
+                    2. <b>Физические барьеры.</b> Ряд зданий музеев и галерей не оснащен специальной инфраструктурой для маломобильных групп населения. Цифровое экспонирование не требует физического присутствия виртуального посетителя.<br><br>
+                    <b>Цель</b> создания данного веб-каталога — сбор и структурирование всех доступных виртуальных туров и цифровых копий экспонатов пермских музеев и галерей.
+                </p>
+            </div>
+        </article>
+    </main>
+
+</body>
+</html>

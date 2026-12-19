@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наследие без границ // Пермь</title>
+    <!-- Подключение шрифта Montserrat (начертания 300 и 400) -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="../static/styles.css">
+</head>
+<body class="body">
+    <header class="header">
+        <div class="header__content">
+            <a href="{{ url_for('home') }}" class="header__link">НБГП/</a>
+            <a href="{{ url_for('cat_mus') }}" class="header__link header__link--active">КАТАЛОГ/</a>
+            <!-- Пустой блок для правой оранжевой линии -->
+            <div class="header__spacer"></div>
+        </div>
+    </header>
+    <main class="main">
+        <div class="catalogue">
+            <div class="card">
+                <h2 class="card__title">ПЕРМСКИЙ ГОСУДАРСТВЕННЫЙ УНИВЕРСИТЕТ</h2>
+                <p class="card__article">+ Цифровые двойники экспонатов из древнеегипетских и античных коллекций<br>+ Виртуальные туры по Музею истории Пермского университета и Музею палеонтологии и исторической геологии</p>
+                <a href="{{ url_for('cat_psu') }}">
+                    <img class="card__img" src="../static/images/psu_placeholder.png" alt="Перейти в каталог ПГУ">
+                    <img class="card__img card__img--hover" src="../static/images/psu_act.png" alt="">
+                </a>
+            </div>
+            <div class="card">
+                <h2 class="card__title">ПЕРМСКАЯ ГОСУДАРСТВЕННАЯ ХУДОЖЕСТВЕННАЯ ГАЛЕРЕЯ</h2>
+                <p class="card__article">+ Цифровые двойники экспонатов из коллекции храмовой пермской деревянной скульптуры</p>
+                <a href="{{ url_for('cat_psag') }}">
+                    <img class="card__img" src="../static/images/psag_placeholder.png" alt="Перейти в каталог ПГХГ">
+                    <img class="card__img card__img--hover" src="../static/images/psag_act.png" alt="">
+                </a>
+            </div>
+            <div class="card">
+                <h2 class="card__title">ДОМ МЕШКОВА</h2>
+                <p class="card__article">+ Виртуальный тур по Дому Мешкова<br>+ Виртуальный тур по выставке «Поехали!»<br>+ Виртуальный тур по выставке «Если не будет писем, значит меня нет...»</p>
+                <a href="{{ url_for('cat_mm') }}">
+                    <img class="card__img" src="../static/images/mm_placeholder.png" alt="Перейти в каталог ПГУ">
+                    <img class="card__img card__img--hover" src="../static/images/mm_act.png" alt="">
+                </a>
+            </div>
+            <div class="card">
+                <h2 class="card__title">МУЗЕЙ-ДИОРАМА</h2>
+                <p class="card__article">+ Виртуальный тур по выставке «Шли эшелоны на фронт…»<br>+ Виртуальный тур по выставке «Ветер в колёсах: из истории советского мотоцикла»</p>
+                <a href="{{ url_for('cat_md') }}">
+                    <img class="card__img" src="../static/images/md_placeholder.png" alt="Перейти в каталог ПГУ">
+                    <img class="card__img card__img--hover" src="../static/images/md_act.png" alt="">
+                </a>
+            </div>
+            <div class="card">
+                <h2 class="card__title">МУЗЕЙ ПЕРМСКИХ ДРЕВНОСТЕЙ</h2>
+                <p class="card__article">+ Виртуальный тур по Музею пермских древностей</p>
+                <a href="{{ url_for('cat_pam') }}">
+                    <img class="card__img" src="../static/images/pam_placeholder.png" alt="Перейти в каталог МПД">
+                    <img class="card__img card__img--hover" src="../static/images/pam_act.png" alt="">
+                </a>
+            </div>
+            <div class="card">
+                <h2 class="card__title">ДЕТСКИЙ МУЗЕЙНЫЙ ЦЕНТР</h2>
+                <p class="card__article">+ Виртуальный тур по Детскому музейному центру</p>
+                <a href="{{ url_for('cat_cmc') }}">
+                    <img class="card__img" src="../static/images/cmc_placeholder.png" alt="Перейти в каталог ПГУ">
+                    <img class="card__img card__img--hover" src="../static/images/cmc_act.png" alt="">
+                </a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

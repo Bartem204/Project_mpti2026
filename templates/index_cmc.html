@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наследие без границ // Пермь</title>
+    <!-- Подключение шрифта Montserrat (начертания 300 и 400) -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="../static/styles.css">
+</head>
+<body class="body">
+
+    <header class="header">
+        <div class="header__content">
+            <a href="{{ url_for('home') }}" class="header__link">НБГП/</a>
+            <a href="{{ url_for('cat_mus') }}" class="header__link">КАТАЛОГ/</a>
+            <a href="{{ url_for('cat_pam') }}" class="header__link header__link--active">ДМЦ</a>
+            <!-- Пустой блок для правой оранжевой линии -->
+            <div class="header__spacer"></div>
+        </div>
+    </header>
+    <main class="main">
+        <div class="catalogue">
+            <div class="card">
+                <h2 class="card__title">ВИРТУАЛЬНАЯ ВЫСТАВКА «ДЕТСКИЙ МУЗЕЙНЫЙ ЦЕНТР. ОНЛАЙН»</h2>
+                <p class="card__article">Виртуальный тур по Детскому музейному центру</p>
+                <a href="https://museumperm.ru/3d-expo/vtour-web/vtour-web/">
+                    <img class="card__img" src="../static/images/vt_placeholder.png" alt="Перейти к виртуальному туру">
+                    <img class="card__img card__img--hover" src="../static/images/vt_act.png" alt="">
+                </a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

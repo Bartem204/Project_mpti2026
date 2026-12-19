@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наследие без границ // Пермь</title>
+    <!-- Подключение шрифта Montserrat (начертания 300 и 400) -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="../static/styles.css">
+</head>
+<body class="body">
+
+    <header class="header">
+        <div class="header__content">
+            <a href="{{ url_for('home') }}" class="header__link">НБГП/</a>
+            <a href="{{ url_for('cat_mus') }}" class="header__link">КАТАЛОГ/</a>
+            <a href="{{ url_for('cat_pam') }}" class="header__link header__link--active">МM</a>
+            <!-- Пустой блок для правой оранжевой линии -->
+            <div class="header__spacer"></div>
+        </div>
+    </header>
+    <main class="main">
+        <div class="catalogue">
+            <div class="card">
+                <h2 class="card__title">ВИРТУАЛЬНАЯ ВЫСТАВКА «ДОМ МЕШКОВА. ОНЛАЙН»</h2>
+                <p class="card__article">Тур включает знакомство с 50 ключевыми экспонатами музея, обзорную экскурсию по экспозиции, тематическую экскурсию с тифлокомментированием, детский квест</p>
+                <a href="https://museumperm.ru/3d-expo/meshkov/">
+                    <img class="card__img" src="../static/images/vt_placeholder.png" alt="Перейти к виртуальному туру">
+                    <img class="card__img card__img--hover" src="../static/images/vt_act.png" alt="">
+                </a>
+            </div>
+            <div class="card">
+                <h2 class="card__title">ВИРТУАЛЬНАЯ ВЫСТАВКА «ПОЕХАЛИ»</h2>
+                <p class="card__article">Виртуальный тур по выставке «Поехали!», открытой 31 мая 2016 года и приуроченной к 55-летию полёта в космос Юрия Гагарина.</p>
+                <a href="https://museumperm.ru/3d-expo/perm-poekhali/">
+                    <img class="card__img" src="../static/images/vt_placeholder.png" alt="Перейти к виртуальному туру">
+                    <img class="card__img card__img--hover" src="../static/images/vt_act.png" alt="">
+                </a>
+            </div>
+            <div class="card">
+                <h2 class="card__title">ВИРТУАЛЬНАЯ ВЫСТАВКА «ЕСЛИ НЕ БУДЕТ ПИСЕМ, ЗНАЧИТ МЕНЯ НЕТ... ПИСЬMА 1941-1945 ГГ.»</h2>
+                <p class="card__article">Виртуальный тур по выставке «Если не будет писем, значит меня нет... Письма 1941-1945 гг.», приуроченной к 75-летию Великой Победы.</p>
+                <a href="https://museumperm.ru/3d-expo/letters/letters/">
+                    <img class="card__img" src="../static/images/vt_placeholder.png" alt="Перейти к виртуальному туру">
+                    <img class="card__img card__img--hover" src="../static/images/vt_act.png" alt="">
+                </a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
