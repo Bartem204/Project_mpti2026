@@ -71,7 +71,7 @@ html {
 
 .article__text {
     font-size: 16px; /* */
-    font-weight: 400;
+    font-weight: 300;
     line-height: 1.4;
 }
 
@@ -156,7 +156,7 @@ html {
     grid-row: 2;
     padding-top: 20px;
     font-size: 16px;
-    font-weight: 400;
+    font-weight: 300;
     line-height: 1.45;
     color: rgb(245, 245, 240);
 }

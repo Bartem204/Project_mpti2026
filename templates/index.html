@@ -15,7 +15,6 @@
     <header class="header">
         <div class="header__content">
             <a href="{{ url_for('home') }}" class="header__link header__link--active">НБГП/</a>
-            <a href="{{ url_for('cat_mus') }}" class="header__link">КАТАЛОГ/</a>
             <!-- Пустой блок для правой оранжевой линии -->
             <div class="header__spacer"></div>
         </div>
@@ -33,6 +32,32 @@
                 </p>
             </div>
         </article>
+        <div class="catalogue">
+            <div class="card">
+                <h2 class="card__title">КАТАЛОГ УЧРЕЖДЕНИЙ</h2>
+                <p class="card__article">Филиалы Пермского краеведческого музея, Пермская государственная художественная галерея, исторический и минералогический музеи Пермского государственного университета</p>
+                <a href="{{ url_for('cat_mus') }}">
+                    <img class="card__img" src="../static/images/org_placeholder.png" alt="Перейти к каталогу">
+                    <img class="card__img card__img--hover" src="../static/images/org_act.png" alt="">
+                </a>
+            </div>
+            <div class="card">
+                <h2 class="card__title">КАТАЛОГ ВИРТУАЛЬНЫХ ТУРОВ</h2>
+                <p class="card__article">Виртуальный тур — интерактивный цифровой формат, представленный системой сферических панорам реального музейного пространства, с встроенными информационными материалами</p>
+                <a href="{{ url_for('cat_vt') }}">
+                    <img class="card__img" src="../static/images/vt_placeholder.png" alt="Перейти к каталогу">
+                    <img class="card__img card__img--hover" src="../static/images/vt_act.png" alt="">
+                </a>
+            </div>
+            <div class="card">
+                <h2 class="card__title">КАТАЛОГ ЦИФРОВЫХ КОПИЙ ЭКСПОНАТОВ</h2>
+                <p class="card__article">Цифровые копии — 3D-модели музейных экспонатов, созданные с помощью лазерного сканирования, фотограмметрии или иных методов оцифровки</p>
+                <a href="{{ url_for('cat_dc') }}">
+                    <img class="card__img" src="../static/images/dc_placeholder.png" alt="Перейти к каталогу">
+                    <img class="card__img card__img--hover" src="../static/images/dc_act.png" alt="">
+                </a>
+            </div>
+        </div>
     </main>
 
 </body>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наследие без границ // Пермь</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="../static/styles.css">
+</head>
+<body class="body">
+
+    <header class="header">
+        <div class="header__content">
+            <a href="{{ url_for('home') }}" class="header__link">НБГП/</a>
+            <a href="{{ url_for('cat_mus') }}" class="header__link">КАТАЛОГ/</a>
+            <a href="{{ url_for(current_endpoint) }}" class="header__link header__link--active">
+                {{ museum_name }}
+            </a>
+            <div class="header__spacer"></div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="catalogue">
+            {% for item in objects %}
+            <div class="card">
+                <h2 class="card__title">{{ item.title }}</h2>
+                <p class="card__article">{{ item.article | replace('\n', '<br>') | safe }}</p>
+                <a href="{{ item.link }}" target="_blank" rel="noopener noreferrer">
+                    <img class="card__img"
+                         src="{{ item.img }}"
+                         alt="{{ 'Перейти к виртуальному туру' if item.type == 'vt' else 'Перейти к объекту' }}">
+                    <img class="card__img card__img--hover"
+                         src="{{ item.img_act }}"
+                         alt="">
+                </a>
+            </div>
+            {% endfor %}
+        </div>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "АМУЛЕТ УДЖАТ (ГЛАЗ ХОРА)",
+    "article": "Древний Египет, 664-332 гг.до н.э., Поздний период, XXVI—XXX династии\nМИПУ ХФ 3321",
+    "img": "../static/images/Wedjat.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/wedjat-eye-of-horus-8a60c107d7354c65b3b0f99293d91ea2"
+  },
+  {
+    "id": 2,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "АРИБАЛЛИЧЕСКИЙ ЛЕКИФ",
+    "article": "Древняя Греция, Ольвия, IV в. до н. э.\nМИПУ ХФ 549",
+    "img": "../static/images/Lekythos.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/lekythos-e23680d85fea47d4abe4b8b94e8145b4"
+  },
+  {
+    "id": 3,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "АРИБАЛЛ",
+    "article": "Древняя Греция, Коринф, первая четверть VI в. до н.э.\nМИПУ ХФ 686",
+    "img": "../static/images/Aryballos.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/aryballos-b3bf234c4ae342edac852f67b131ced3"
+  },
+  {
+    "id": 4,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "ЛАГИНОС",
+    "article": "Древняя Греция, III-II вв. до н. э.\nМИПУ ХФ 729",
+    "img": "../static/images/Laginos.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/laginos-07adc6bf9ad54d82ae8ea42a18dda748"
+  },
+  {
+    "id": 5,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "ЛЕКИФ",
+    "article": "Древняя Греция, Афины, IV в. до н. э.",
+    "img": "../static/images/Lekythos_2.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/7e871f0c24e744dba3b2bbb04018a416"
+  },
+  {
+    "id": 6,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "ЛЕКИФ",
+    "article": "Древняя Греция\nМИПУ ХФ 1024",
+    "img": "../static/images/Lekythos_3.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/lekythos-6f40c3bc6d4b418080d22b24294528bb"
+  },
+  {
+    "id": 7,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "ЛЕКИФ",
+    "article": "Древняя Греция, VI-V вв. до н. э.\nМИПУ ХФ 2919",
+    "img": "../static/images/Lekythos_4.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/lekythos-39ea8b83fe5145ab815a6fd6f62cba14"
+  },
+  {
+    "id": 8,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "МАСКА МЕДУЗЫ ГОРГОНЫ",
+    "article": "Древняя Греция, II в. н. э\nМИПУ ХФ 1205",
+    "img": "../static/images/Mask_of_Gorgon_Medusa.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/mask-of-gorgon-medusa-e3e1bb01bd4649208d9df9bc38561831"
+  },
+  {
+    "id": 9,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "МАСКА ТРАГИЧЕСКАЯ",
+    "article": "Древняя Греция, I в. до н. э.\nМИПУ ХФ 3022",
+    "img": "../static/images/Tragic_mask.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/tragic-mask-3904675637d84e5bbd44db9c70d5cc54"
+  },
+  {
+    "id": 10,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "ОЙНОХОЯ",
+    "article": "Древняя Греция, Коринф, VII в. до н.э.\nМИПУ ХФ 538",
+    "img": "../static/images/Oenochoe.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/oenochoe-890362bf325c47719d947f1e2039fdc8"
+  },
+  {
+    "id": 11,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "СВЕТИЛЬНИК",
+    "article": "Древняя греция, I-II вв. н. э.\nМИПУ ХФ 2891",
+    "img": "../static/images/Lamp.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/lamp-d9eb44d20c9a4751a730c75aaf751ea5"
+  },
+  {
+    "id": 12,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "СКУЛЬПТУРА ДЯГИЛЕВА РАБОТЫ ЭРНСТА НЕИЗВЕСТНОГО",
+    "article": "-",
+    "img": "../static/images/Sculpture_of_Diaghilev.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/40dfc4b69aca4beeaffee833bc1c5be0"
+  },
+  {
+    "id": 13,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "СТАТУЭТКА АНУБИСА",
+    "article": "Древний Египет, поздний период, XXVI-XXX династии, 664-332 гг. до н.э.\nМИПУ ХФ 3143",
+    "img": "../static/images/Anubis.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/anubis-bd421ac043794db2ba7ed1291793b1a8"
+  },
+  {
+    "id": 14,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "СТАТУЭТКА БА",
+    "article": "Древний Египет, 664-332 гг.дo н.э, Поздний период, XXVI-XXX династии\nМИПУ ХФ 2810",
+    "img": "../static/images/Ba_bird.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/ba-bird-771a9d0c3d24455b8d9291848cadcae0"
+  },
+  {
+    "id": 15,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "СТАТУЭТКА ЛЬВА С ГЛАЗОМ УДЖАТ",
+    "article": "Древний Египет, 332-30 гг. до н.э., династия Птолемеев\nМИПУ ХФ 3219",
+    "img": "../static/images/Lion_with_Wedjat.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/lion-with-wedjat-bb958f4c9ea24f27bfb8eed19046b668"
+  },
+  {
+    "id": 16,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "УШЕБТИ КА-ПТАХА",
+    "article": "Древний Египет, 664-332 гг.до н.э, Поздний период, XXVI-XXX династии\nМИПУ ХФ 3411",
+    "img": "../static/images/Ushabti_of_Ka_Ptah.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/ushabti-of-ka-ptah-4ec779df94b841e0b80035a9f621c819"
+  },
+  {
+    "id": 17,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "ФРАГМЕНТ СТАТУИ БОГА ТОТА В ОБРАЗЕ ИБИСА",
+    "article": "Фрагмент статуи бога Тота в образе ибиса. I тыс. до н.э., Древний Египет Бронза",
+    "img": "../static/images/Fragment_of_a_statue_of_the_god_Thoth.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/76cee50de1374f0ab1296694f3f04090"
+  },
+  {
+    "id": 18,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "ФРАГМЕНТ ЧЕЛЮСТИ ПЕЩЕРНОГО МЕДВЕДЯ",
+    "article": "Фрагмент челюсти пещерного медведя (Ursus spelaeus)",
+    "img": "../static/images/Ursus_spelaeus.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/5afc5d8c0919456dacc3cc98a75b665c"
+  },
+  {
+    "id": 19,
+    "type": "dc",
+    "museum_id": "psu",
+    "title": "ЭРОТ С ПЕТУХОМ",
+    "article": "Древняя Греция, I в. н. э.\nМИПУ ХФ 3034",
+    "img": "../static/images/Eros_with_rooster.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/eros-with-rooster-7fdaee8d7c6e4696a10b673d8b91607c"
+  },
+  {
+    "id": 20,
+    "type": "vt",
+    "museum_id": "psu",
+    "title": "3D-ТУР ПО СТАРОЙ ЭКСПОЗИЦИИ МУЗЕЯ",
+    "article": "Виртуальный тур по Музею истории Пермского государственного университета. Представлены материалы, посвящённые истории вуза, и экспонаты из древнеегипетской и античной коллекций",
+    "img": "../static/images/vt_placeholder.png",
+    "img_act": "../static/images/vt_act.png",
+    "link": "https://elis.psu.ru/node/643097"
+  },
+  {
+    "id": 21,
+    "type": "vt",
+    "museum_id": "psu",
+    "title": "3D-ТУР ПО ЭКСПОЗИЦИИ МУЗЕЯ МИНЕРАЛОГИИ",
+    "article": "Описание отсутствует",
+    "img": "../static/images/vt_placeholder.png",
+    "img_act": "../static/images/vt_act.png",
+    "link": "https://elis.psu.ru/node/643236"
+  },
+  {
+    "id": 22,
+    "type": "dc",
+    "museum_id": "psag",
+    "title": "АНГЕЛ ИЗ СТРАСТНОГО АНГЕЛЬСКОГО ЧИНА",
+    "article": "Никон Кирьянов, до 1906 года\nДерево (липа), резьба, масло",
+    "img": "../static/images/Angel.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/e5b62cf3a21e4d8b9fb8397a256f156b"
+  },
+  {
+    "id": 23,
+    "type": "dc",
+    "museum_id": "psag",
+    "title": "БЛАГОСЛАВЛЯЮЩИЙ САВАОФ",
+    "article": "Неизвестный мастер, XVIII век\nДерево, резьба, левкас, темпера.",
+    "img": "../static/images/Sabaoth.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/898336cbdc74445e9498b76cc6eaec82"
+  },
+  {
+    "id": 24,
+    "type": "dc",
+    "museum_id": "psag",
+    "title": "ЕВАНГЕЛИСТ ИОАНН",
+    "article": "Неизвестный мастер, XVIII век\nДерево, резьба, левкас, масло, позолота на полимен",
+    "img": "../static/images/John_the_Evangelist.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/db7139bb3b9141abbeac201a0bec9866"
+  },
+  {
+    "id": 25,
+    "type": "dc",
+    "museum_id": "psag",
+    "title": "ЕВАНГЕЛИСТ ЛУКА",
+    "article": "Неизвестный мастер, XVIII век\nДерево, резьба, левкас, масло, позолота на полимент",
+    "img": "../static/images/Luke_the_Evangelist.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/9157fcd4c96c4c57be0f056db5a21def"
+  },
+  {
+    "id": 26,
+    "type": "dc",
+    "museum_id": "psag",
+    "title": "ЕВАНГЕЛИСТ МАРК",
+    "article": "Неизвестный мастер, XVIII век\nДерево, резьба, левкас, масло, позолота на полимент",
+    "img": "../static/images/Mark_the_Evangelist.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/1fc82993c5f34c5fb2573c01051a1903"
+  },
+  {
+    "id": 27,
+    "type": "dc",
+    "museum_id": "psag",
+    "title": "ХЕРУВИМ",
+    "article": "Никон Кирьянов, до 1906 года\nДерево, левкас, масло",
+    "img": "../static/images/Cherub.png",
+    "img_act": "../static/images/obj_act.png",
+    "link": "https://sketchfab.com/3d-models/8337830a54c34771bc675ddefdf0882f"
+  },
+  {
+    "id": 28,
+    "type": "vt",
+    "museum_id": "mm",
+    "title": "ВИРТУАЛЬНАЯ ВЫСТАВКА «ДОМ МЕШКОВА. ОНЛАЙН»",
+    "article": "Тур включает знакомство с 50 ключевыми экспонатами музея, обзорную экскурсию по экспозиции, тематическую экскурсию с тифлокомментированием, детский квест",
+    "img": "../static/images/vt_placeholder.png",
+    "img_act": "../static/images/vt_act.png",
+    "link": "https://museumperm.ru/3d-expo/meshkov/"
+  },
+  {
+    "id": 29,
+    "type": "vt",
+    "museum_id": "mm",
+    "title": "ВИРТУАЛЬНАЯ ВЫСТАВКА «ПОЕХАЛИ»",
+    "article": "Виртуальный тур по выставке «Поехали!», открытой 31 мая 2016 года и приуроченной к 55-летию полёта в космос Юрия Гагарина.",
+    "img": "../static/images/vt_placeholder.png",
+    "img_act": "../static/images/vt_act.png",
+    "link": "https://museumperm.ru/3d-expo/perm-poekhali/"
+  },
+  {
+    "id": 30,
+    "type": "vt",
+    "museum_id": "mm",
+    "title": "ВИРТУАЛЬНАЯ ВЫСТАВКА «ЕСЛИ НЕ БУДЕТ ПИСЕМ, ЗНАЧИТ МЕНЯ НЕТ... ПИСЬMА 1941-1945 ГГ.»",
+    "article": "Виртуальный тур по выставке «Если не будет писем, значит меня нет... Письма 1941-1945 гг.», приуроченной к 75-летию Великой Победы.",
+    "img": "../static/images/vt_placeholder.png",
+    "img_act": "../static/images/vt_act.png",
+    "link": "https://museumperm.ru/3d-expo/letters/letters/"
+  },
+  {
+    "id": 31,
+    "type": "vt",
+    "museum_id": "md",
+    "title": "ВИРТУАЛЬНАЯ ВЫСТАВКА «ШЛИ ЭШЕЛОНЫ НА ФРОНТ…»",
+    "article": "Виртуальный тур по выставке «Шли эшелоны на фронт…», приуроченной к 70-летию со дня Победы в Великой Отечественной войне.",
+    "img": "../static/images/vt_placeholder.png",
+    "img_act": "../static/images/vt_act.png",
+    "link": "https://museumperm.ru/3d-expo/perm-eshelony/"
+  },
+  {
+    "id": 32,
+    "type": "vt",
+    "museum_id": "md",
+    "title": "ВИРТУАЛЬНАЯ ВЫСТАВКА «ВЕТЕР В КОЛЁСАХ: ИЗ ИСТОРИИ СОВЕТСКОГО МОТОЦИКЛА»",
+    "article": "Виртуальный тур по выставке «Ветер в колёсах: из истории советского мотоцикла»",
+    "img": "../static/images/vt_placeholder.png",
+    "img_act": "../static/images/vt_act.png",
+    "link": "https://museumperm.ru/3d-expo/perm-windinthewheels"
+  },
+  {
+    "id": 33,
+    "type": "vt",
+    "museum_id": "pam",
+    "title": "ВИРТУАЛЬНАЯ ВЫСТАВКА «МУЗЕЙ ПЕРМСКИХ ДРЕВНОСТЕЙ. ОНЛАЙН»",
+    "article": "Тур включает обзорную и тематическую экскурсию, 50 экспонатов крупным планом с качественными фотоснимками, 3D- и анимированными моделями, детский интерактивный квест",
+    "img": "../static/images/vt_placeholder.png",
+    "img_act": "../static/images/vt_act.png",
+    "link": "https://museumperm.ru/3d-expo/antiquities/"
+  },
+  {
+    "id": 34,
+    "type": "vt",
+    "museum_id": "cmc",
+    "title": "ВИРТУАЛЬНАЯ ВЫСТАВКА «ДЕТСКИЙ МУЗЕЙНЫЙ ЦЕНТР. ОНЛАЙН»",
+    "article": "Виртуальный тур по Детскому музейному центру",
+    "img": "../static/images/vt_placeholder.png",
+    "img_act": "../static/images/vt_act.png",
+    "link": "https://museumperm.ru/3d-expo/vtour-web/vtour-web/"
+  }
+]
